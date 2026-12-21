@@ -66,9 +66,9 @@ Protótipo em desenvolvimento para mecânicas: o cliente vê o próprio carro em
 ### 🦂 Escorpiões em Cotia: pipeline de dados (SINAN × INMET)
 Pipeline de engenharia de dados que trata as notificações de acidentes por escorpião da região de Cotia e as cruza com o clima diário, em camadas Bronze → Silver → Gold.
 
-<a href="https://github.com/dudumimimax-code/escorpioes-cotia-pipeline/blob/main/docs/video/tutorial-pipeline.mp4"><img src="assets/escorpioes-tutorial-previa.gif" alt="Prévia do tutorial narrado do pipeline: notebook do SINAN rodando no Colab" width="640"></a>
+<a href="https://cdn.jsdelivr.net/gh/dudumimimax-code/escorpioes-cotia-pipeline@main/docs/video/tutorial-pipeline.mp4"><img src="assets/escorpioes-tutorial-previa.gif" alt="Prévia do tutorial narrado do pipeline: notebook do SINAN rodando no Colab" width="640"></a>
 
-🎬 [Assistir ao tutorial narrado (1 min)](https://github.com/dudumimimax-code/escorpioes-cotia-pipeline/blob/main/docs/video/tutorial-pipeline.mp4): do arquivo bruto no Drive à base Gold aberta no Excel.
+🎬 [Assistir ao tutorial narrado (1 min)](https://cdn.jsdelivr.net/gh/dudumimimax-code/escorpioes-cotia-pipeline@main/docs/video/tutorial-pipeline.mp4): do arquivo bruto no Drive à base Gold aberta no Excel.
 
 - Mais de 7 mil casos de 2016 a 2026, decodificados e cruzados com chuva, temperatura e umidade por **SQL no DuckDB** (99,9% dos casos com clima).
 - Leitura do SINAN otimizada: de mais de 10 minutos para cerca de **36 segundos**, filtrando os bytes do arquivo antes de decodificar.
