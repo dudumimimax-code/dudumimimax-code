@@ -21,6 +21,8 @@ Estudante de **Ciência de Dados** (Tecnólogo na Fatec Cotia) e profissional da
 ### 🏭 Qualidade digital na pintura da Ornare (trabalho de FDE)
 Entrei no setor de Qualidade de uma indústria de móveis de alto padrão e, antes de escrever código, entrevistei os operadores um por um. O apontamento de defeitos do Buy Off era feito no papel. A partir daí, construí do zero:
 
+![Planta 3D da pintura com mapa de calor do Buy Off e formulário de lançamento no celular, com dados fictícios](assets/ornare-qualidade-pintura.png)
+
 - **Coleta de dados:** formulário digital acessado por QR code no celular, com os códigos de defeito de cada setor. A melhoria foi aprovada pela diretoria e hoje cobre a Pintura e a Usinagem.
 - **Base centralizada:** cada lançamento vira uma linha no Google Sheets, por meio de um servidor em Google Apps Script com chaves de acesso separadas para lançar e consultar.
 - **Dashboard em tempo real:** filtros por área, setor, turno e período, tendência semanal e mensal, top 10 defeitos e peças ruins por posto. Atualiza sozinho a cada 5 minutos.
@@ -46,8 +48,14 @@ SaaS de agendamento para consultórios odontológicos, já em piloto com um cons
 ### 🚗 Oficina 3D: visualização do veículo para oficinas
 Protótipo em desenvolvimento para mecânicas: o cliente vê o próprio carro em 3D e entende onde está o problema.
 
-- Vistas de carroceria, raio-X e só a mecânica, além da vista explodida das peças.
-- Clique em uma peça para ver o que ela é e somar ao orçamento. Tem carros, picape e motos.
+![Oficina 3D: Hatch em raio-X abrindo e fechando a vista explodida](assets/oficina3d-vista-explodida.gif)
+
+- Vistas de lataria, raio-X e só a mecânica, além da vista explodida das peças.
+- Clique em uma peça e veja o que ela faz, os sinais que o cliente percebe, os defeitos mais comuns e quando trocar. Depois, marque como OK, Atenção ou Trocar para montar o orçamento e copiar o resumo para o WhatsApp.
+- Peças separadas por sistema (motor, arrefecimento, transmissão, suspensão, freios, elétrica e outros), em carros, picape e motos.
+
+<img src="assets/oficina3d-ar-condicionado.png" alt="Ficha do compressor do ar-condicionado na Oficina 3D" width="720">
+
 - **Tecnologias:** Three.js, JavaScript, modelos 3D (GLB), GitHub Pages.
 - 🌐 [Abrir a Oficina 3D](https://dudumimimax-code.github.io/Projeto-mecanico/carro3d/) · [Repositório](https://github.com/dudumimimax-code/Projeto-mecanico)
 
