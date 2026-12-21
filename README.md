@@ -19,6 +19,8 @@ Estudante de **Ciência de Dados** (Tecnólogo na Fatec Cotia) e profissional da
 - Equipe de 6 pessoas, em que sou o **Scrum Master** (planejo as sprints e distribuo as tasks) e cuido da parte de **IA**. O projeto despertou o interesse da Secretaria de Meio Ambiente de Cotia.
 ![Painel da secretaria do AVISA.AÍ: mapa de calor e prioridades, com dados fictícios](assets/avisa-painel-prefeitura.png)
 
+<sub>Telas em modo demonstração, com dados fictícios. Fotos dos relatos: Wikimedia Commons, com autores e licenças listados em <a href="https://github.com/dudumimimax-code/AVISA-AI/blob/main/dados/dashboard/public/fotos/creditos.json">creditos.json</a>.</sub>
+
 - **Tecnologias:** React, Vite, Leaflet, Python, FastAPI, API do Claude, Docker, Render, Google Apps Script.
 - 🌐 [Abrir o app](https://dudumimimax-code.github.io/AVISA-AI/) · [Painel da prefeitura](https://dudumimimax-code.github.io/AVISA-AI/painel/) · [Repositório](https://github.com/dudumimimax-code/AVISA-AI)
 
