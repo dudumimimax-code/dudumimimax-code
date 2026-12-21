@@ -11,11 +11,15 @@ Estudante de **Ciência de Dados** (Tecnólogo na Fatec Cotia) e profissional da
 ### 🏙️ AVISA.AÍ: cidadania com IA · 🥈 2º lugar no Hackathon Fatec Cotia
 **População fotografa, IA valida, prefeitura age.** Cotia tem buracos, descarte irregular de lixo, esgoto a céu aberto e desmatamento espalhados pela cidade, e só 3 guardas ambientais para fiscalizar tudo. O AVISA.AÍ transforma a população em fiscal.
 
+![App do morador do AVISA.AÍ: relatar, confirmar relatos de vizinhos e ganhar pontos](assets/avisa-app-morador.png)
+
 - **Relato:** o cidadão fotografa o problema, escolhe a categoria e envia com a localização. Cada participação vale pontos, trocados por recompensas de parceiros.
 - **Validação com IA:** uma camada de antifraude local (foto repetida, GPS longe do local, foto antiga ou sem metadados) e visão computacional com o Claude, que confere a categoria, a veracidade e a gravidade (níveis I, II e III). Vizinhos confirmam o relato com uma nova foto.
 - **Ação:** a prefeitura recebe tudo organizado e priorizado em um painel com mapa de calor por categoria e nível, além de um modelo que aponta onde os problemas tendem a surgir.
 - Equipe de 6 pessoas, em que sou o **Scrum Master** (planejo as sprints e distribuo as tasks) e cuido da parte de **IA**. O projeto despertou o interesse da Secretaria de Meio Ambiente de Cotia.
-- **Tecnologias:** JavaScript, Python, FastAPI, API do Claude, Docker, Render, Google Apps Script.
+![Painel da secretaria do AVISA.AÍ: mapa de calor e prioridades, com dados fictícios](assets/avisa-painel-prefeitura.png)
+
+- **Tecnologias:** React, Vite, Leaflet, Python, FastAPI, API do Claude, Docker, Render, Google Apps Script.
 - 🌐 [Abrir o app](https://dudumimimax-code.github.io/AVISA-AI/) · [Painel da prefeitura](https://dudumimimax-code.github.io/AVISA-AI/painel/) · [Repositório](https://github.com/dudumimimax-code/AVISA-AI)
 
 ### 🏭 Qualidade digital na pintura da Ornare (trabalho de FDE)
