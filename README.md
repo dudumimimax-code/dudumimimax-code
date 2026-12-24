@@ -4,6 +4,14 @@ Estudante de **Ciência de Dados** (Tecnólogo na Fatec Cotia) e profissional da
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos_Eduardo-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-almeida31/)
 
+## 🖼️ Conheça meu portfólio em 3D
+
+[![Galeria 3D do Carlos Eduardo: corredor com os projetos em quadros nas paredes](assets/galeria-3d.jpg)](https://dudumimimax-code.github.io/Repositorios/)
+
+Uma galeria para visitar pelo navegador, no computador ou no celular. Cada quadro é um projeto: clique nele para se aproximar e testar uma demonstração.
+
+🌐 **[Entrar na galeria](https://dudumimimax-code.github.io/Repositorios/)**
+
 ---
 
 ## 🚀 Projetos em destaque
@@ -136,4 +144,4 @@ Modelo de machine learning que classifica transações como fraudulentas ou leg�
 
 ## 📫 Contato
 
-Me encontre no [LinkedIn](https://www.linkedin.com/in/carlos-almeida31/). Vamos conversar sobre dados!
+Me encontre no [LinkedIn](https://www.linkedin.com/in/carlos-almeida31/) ou visite minha [galeria 3D](https://dudumimimax-code.github.io/Repositorios/). Vamos conversar sobre dados!
