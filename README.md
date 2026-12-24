@@ -3,6 +3,7 @@
 Estudante de **Ciência de Dados** (Tecnólogo na Fatec Cotia) e profissional da área de **qualidade industrial**. Uso dados, IA e automação para transformar informação em decisão. Foco em **FDE (Forward Deployed Engineering)**, **Data Analytics** e **Automação**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos_Eduardo-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-almeida31/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chame_no_chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5511945255790)
 
 ## 🖼️ Conheça meu portfólio em 3D
 
